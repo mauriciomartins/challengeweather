@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">CHALLENGEWeather App</string>
+    <string name="button_name">Search</string>
+    <string name="label_enter_url">City</string>
+    <string name="name_description">Name: %s</string>
+    <string name="temperature_description">Temperature: %s</string>
+    <string name="weather_description">Weather description: %s</string>
+    <string name="recently_weather_description">Recently Weather</string>
+
+</resources>
